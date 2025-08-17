@@ -1,0 +1,10 @@
+adafruit-blinka==8.48.0
+adafruit-circuitpython-pca9685==3.4.10
+adafruit-circuitpython-motor==3.4.13
+adafruit-circuitpython-rgb-display==3.12.1
+Pillow==10.3.0
+numpy==1.26.4
+SpeechRecognition==3.14.3
+PyAudio==0.2.14
+python-dotenv==1.0.1
+# picamera2 + opencv are from apt on Raspberry Pi; we import system packages.
